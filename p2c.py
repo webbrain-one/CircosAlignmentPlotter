@@ -157,7 +157,7 @@ def readTargets(targets, correspondance, contig_lengths) :
     for line in open(targets, "r") :
         s = line.strip().split("\t")
         #print("s: " + "_".join(x for x in s)) # DEBUG
-        if len(s) == 0 or s[0] == "" :
+        if len(s) < 3 or s[0] == "" :
             continue
         ctg = s[0]
         start = int(s[1])
